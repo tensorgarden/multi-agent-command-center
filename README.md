@@ -73,7 +73,7 @@ The demo models a fintech compliance workspace with 10 agent workers across 4 pr
 | Framework | Next.js App Router |
 | Language | TypeScript |
 | Styling | Tailwind CSS |
-| Testing | Vitest: 45 tests covering observability, drift, cost, egress, memory, tool grants, and artifact review |
+| Testing | Vitest: 46 tests covering observability, drift, cost, egress, memory, tool grants, and artifact review |
 | CI | GitHub Actions |
 | Data | TypeScript fixture data, no database required for demo |
 
@@ -105,7 +105,7 @@ Open `http://localhost:3000`.
 ```bash
 npm run lint        # ESLint with zero warnings
 npm run typecheck   # TypeScript strict mode
-npm test            # Vitest. 45 tests, 1 suite
+npm test            # Vitest. 46 tests, 1 suite
 npm run build       # Production build
 ```
 

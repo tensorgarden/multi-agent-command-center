@@ -104,6 +104,7 @@ export interface EgressGateReview {
   target: string;
   egressChannel: EgressChannel;
   sourceKind: TaintSource;
+  sourceEvidenceId: string;
   contextAdmission: ContextAdmission;
   delegatedByAgentId: string | null;
   delegationVerification: DelegationVerification;

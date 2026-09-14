@@ -285,6 +285,13 @@ describe("egress gate", () => {
       expect(review.delegatedByAgentId).not.toBe(review.agentId);
     }
   });
+
+  it("anchors every egress decision to reviewable source evidence", () => {
+    expect(demoEgressGateReviews.length).toBeGreaterThan(0);
+    for (const review of demoEgressGateReviews) {
+      expect(review.sourceEvidenceId).toMatch(/^SRC-EGRESS-/);
+    }
+  });
 });
 
 
